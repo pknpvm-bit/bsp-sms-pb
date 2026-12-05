@@ -105,3 +105,10 @@ jobs:
           path: "*/build/outputs/bundle/release/.aab"
           if-no-files-found: warn
           retention-days: 14
+- name: Upload APK and AAB
+        uses: actions/upload-artifact@v4
+        with:
+          name: bsp-sms-android-build
+          path: |
+            **/*.apk
+            **/*.aab
